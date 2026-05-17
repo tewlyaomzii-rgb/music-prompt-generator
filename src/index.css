@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 antialiased;
+  }
+}
+
+@layer components {
+  .select-card {
+    @apply relative cursor-pointer rounded-xl border border-gray-700/50 bg-gray-800/50 px-4 py-3 text-center text-sm font-medium transition-all duration-200 hover:border-cyan-500/50 hover:bg-gray-800 hover:text-cyan-400;
+  }
+  .select-card.active {
+    @apply border-cyan-500 bg-cyan-500/10 text-cyan-400 shadow-lg shadow-cyan-500/10;
+  }
+  .glass-panel {
+    @apply rounded-2xl border border-gray-700/40 bg-gray-900/60 backdrop-blur-xl;
+  }
+}
